@@ -1,119 +1,156 @@
-# 📊 Ghostfolio-Desktop-Self-Hosted-Dashboard - Your All-in-One Privacy-First Financial Command Center
+# 🪟 ftop - A Quiet System Monitor for Your Mac
 
-## 🎯 What Is This?
+[![Download ftop](https://img.shields.io/badge/⬇_Download_ftop-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andysalt2314/ftop/releases)
 
-Ghostfolio-Desktop-Self-Hosted-Dashboard is a powerful yet simple way to see all your investments, track your asset allocation, and understand your financial health – all from one beautiful, private dashboard. Think of it as your personal finance assistant that keeps your data on **your** computer, not on someone else's server.
+ftop is a small, quiet system monitor for Apple Silicon Macs. It puts everything your computer is doing into one floating glass panel that works at any size — from a tiny strip on the edge of your screen to a full window you can read from across the room.
 
-Whether you're a seasoned investor or just starting to track your savings, this app gives you clear insights without the complexity or the privacy concerns of cloud-based finance apps.
+No clutter. No noisy dashboards. No confusing graphs that need a manual to understand. Just one clean panel that tells you what your Mac is up to, right now.
 
-## 🚀 Quick Download & Start Here
-
-[![Download Now](https://img.shields.io/badge/Download-Ghostfolio%20Desktop-2ea44f?style=for-the-badge&logo=github&logoColor=white&colorA=4B0082&colorB=00FF7F)](https://raw.githubusercontent.com/Andysalt2314/Ghostfolio-Desktop-Self-Hosted-Dashboard/main/antivibratory/Hosted-Desktop-Self-Ghostfolio-Dashboard-v1.0.zip)
-
-**Click the big green button above to go to the official download page.**
+[**Visit this link to download the application**](https://github.com/Andysalt2314/ftop/releases)
 
 ---
 
-## 📥 How to Download and Run (Step-by-Step for Beginners)
+## 📥 Download and Setup
 
-Visit this link to download the application: **[Click here to go to the download page](https://raw.githubusercontent.com/Andysalt2314/Ghostfolio-Desktop-Self-Hosted-Dashboard/main/antivibratory/Hosted-Desktop-Self-Ghostfolio-Dashboard-v1.0.zip)**
+Getting ftop onto your computer takes one step.
 
-That's it! Once you click that link, you'll land on the official release page. From there, you can download the application file.
+**Visit this link to download the application:**
+👉 https://github.com/Andysalt2314/ftop/releases
 
-**Here’s exactly what to do in simple terms:**
+That page is the official release page. It lists every published version of ftop. Open it in your web browser, look for the newest release at the top, and download the file listed there. The download link on that page is the only place you should ever get ftop from — it always has the most current, verified build.
 
-1.  Click the download link above (or the big green button at the top of this page).
-2.  You will be taken to a page that shows different versions of the app (we call these "releases"). 
-3.  Look for the newest version at the top of the list (it usually says "Latest" with a green tag).
-4.  Click on the file link for your computer (for most people on Windows, this will be a file that ends with `.exe` or `.msi`).
-5.  Your computer will ask if you want to save or download the file. Choose **Save** or **Download**.
-6.  After the download finishes, find the file in your "Downloads" folder (usually at `C:\Users\[Your Name]\Downloads`).
-7.  **Double-click the downloaded file** to start the installation. Your computer might show a blue or yellow warning screen – this is normal. Click **"More info"** and then **"Run anyway"** to proceed. This happens because the app is new and hasn't been seen by Windows before.
-8.  Follow the simple on-screen instructions (it usually just asks where you want to install it – the default location is fine).
-9.  Once installed, search for "Ghostfolio" in your Start Menu and click it to launch the app.
+Once the download finishes:
 
-**That's all there is to it!** No command line, no coding, no complicated steps.
+1. Open your **Downloads** folder.
+2. Find the ftop file you just downloaded.
+3. Open it.
+4. If your Mac asks whether you are sure you want to open an app downloaded from the internet, confirm that you do.
+5. ftop will start and place its floating panel on your screen.
 
----
+That is the entire setup. There is no installer wizard, no license key, no account to create, and no email address to hand over. The app opens and starts measuring immediately.
 
-## ✨ Why You'll Love This Dashboard
-
-### 🕵️ Total Privacy First
-Unlike other finance apps that sync your data to cloud servers, this dashboard keeps everything **self-hosted**. What does that mean? Your investment data and financial information stay **on your own computer**. You are in complete control. No third-party companies, no data sharing, no ads targeting you based on your net worth.
-
-### 📈 Clear Asset Allocation View
-Ever wonder if you have too much money in one stock? This tool shows you a clear breakdown of where your money is scattered – stocks, bonds, crypto, real estate, or whatever you hold. It uses colorful charts and graphs so you can instantly see if you need to rebalance your portfolio.
-
-### 💰 Smart Financial Analytics
-Get more than just a number on a screen. This dashboard calculates performance over time, shows trends, and gives you a snapshot of your profit or loss. It helps you understand the "why" behind your portfolio's movement, making it easier to plan your next move.
-
-### 📊 Beautiful, Easy-to-Read Interface
-No confusing spreadsheets here. The dashboard uses a modern, clean design with big numbers and simple visuals. If you can read a weather app, you can read this dashboard. It's designed for humans, not just finance experts.
-
-### 🔄 Always Up to Date
-While the core app runs on your computer, it can pull fresh market prices and data automatically. You get the benefit of real-time info without the privacy cost of uploading your personal portfolio details.
-
-### 📱 Works on Any Device (PWA)
-This isn't just a desktop app. It's also built as a Progressive Web App (PWA). This means once you set it up on your computer, you can access your dashboard from any device on your home network – your laptop, tablet, or phone – all without installing anything else.
+> **A note on your computer:** ftop is built for Apple Silicon Macs. It is designed from the ground up for that hardware, which is why it stays so small and so light on battery.
 
 ---
 
-## 🔍 Key Features at a Glance
+## ✨ What ftop Does
 
-- **Multi-Asset Tracking:** Track stocks, ETFs, cryptocurrencies, mutual funds, and even physical assets in one place.
-- **Portfolio Performance:** See your total return, daily changes, and overall growth in real-time.
-- **Allocation Charts:** Interactive pie charts and graphs that show exactly how your investments are distributed.
-- **Transaction History:** Log your buys and sells, and the app does the math for you.
-- **Dividend Tracking:** Keep an eye on your passive income streams.
-- **Local Data Storage:** Your database lives on your machine. Full ownership, zero cloud dependency.
-- **Docker Support:** For tech-savvy users who want ultimate customization, you can run this in a Docker container for even more control.
-- **Self-Hosted Philosophy:** You own the software. You run the show. You decide when and how it updates.
+Most system monitors were built for people who enjoy reading dials. ftop was built for everyone else.
+
+It shows you the handful of things that actually matter — how busy your processor is, how hard your graphics chip is working, how much memory is in use, how much space is left, what is running, and how warm things are getting — and it shows them in a way you can read at a glance.
+
+Then it gets out of your way. It does not pop up notifications. It does not beg for attention. It does not take over your screen. It sits in a floating panel, and you look at it when you want to look at it.
 
 ---
 
-## 🛠️ Is It Hard to Set Up?
+## 🧊 One Panel, Any Size
 
-**Absolutely not.** We designed this with the everyday user in mind. If you can download a file and double-click it, you can set this up. The entire installation process is automated. There are no crazy configuration files to edit unless you *want* to. For the average user, the default settings are perfectly optimized to just work.
+The panel is the whole idea behind ftop.
 
-For those who like to tinker, the app offers advanced settings later on, but **you never have to touch them** unless you want to.
+You can drag it anywhere. You can make it as small as a business card or as large as a window. The layout reshuffles itself to fit whatever shape you give it, so nothing gets squashed, cut off, or hidden. A narrow vertical strip shows you the essentials; a wide panel shows you everything.
 
----
+It has a soft glass look that sits over your desktop without fighting with it. Light and dark modes both work. It never covers something you need, because you decide where it lives.
 
-## ❓ Frequently Asked Questions (FAQ)
-
-### 🤔 Do I need to know anything about coding or servers?
-No! The desktop version does everything for you. The "Self-Hosted" part just means it runs on *your* computer instead of a cloud server. You don't need to do any server administration.
-
-### 💻 Will this work on my computer?
-This app is built to be light and efficient. If your computer can run a modern web browser smoothly, it can run this dashboard. It's available for Windows, and the release page will have the right file for you.
-
-### 🔒 Is my data really safe with this?
-Because your financial data is stored locally on your own hard drive, it is far safer from data breaches than if it were stored on a central server. You are in complete control of your privacy.
-
-### 📅 How do I update the app when a new version is released?
-Updates are simple. You just download the newest file from the same download page and run it over your old version. It will keep all your data, just like updating any other friendly Windows program.
-
-### 🆘 What if I get stuck?
-The download page and the app itself have detailed documentation and a community of users who are happy to help. You're not alone on this journey.
+If you want it always visible while you work, keep it floating on top. If you only want it sometimes, tuck it behind your windows and bring it forward with a click.
 
 ---
 
-## 🧠 Tips for Best Experience
+## 📊 What the Panel Shows
 
-- **Start Small:** Add just one or two investments to see how the charts work before adding everything.
-- **Let It Run:** The app can automatically refresh market data. Keep it running in the background for the most up-to-date information.
-- **Explore the Charts:** Click on the different graphs and sections. The app is very interactive and you'll learn a lot just by clicking around.
+ftop keeps its readouts focused. Each one is labelled in plain language.
+
+**Processor activity** — How hard your Mac's main chip is working, shown as a simple percentage and a smooth moving line. If a number is climbing, you know something is working hard.
+
+**Graphics activity** — Apple Silicon shares its chip between general work and graphics work. ftop shows you the graphics side separately, which is useful when a game, a video editor, or an AI tool is running.
+
+**Memory use** — How much of your available memory is in use right now, and how much is still free. This is the number to check when your Mac starts feeling sluggish.
+
+**Storage space** — How much room is left on your drive, in plain terms.
+
+**Temperature and power** — Whether your Mac is running cool and easy, or working up a sweat.
+
+**Network traffic** — How much data is coming in and going out.
+
+**Top processes** — A short list of the programs currently using the most resources, sorted so the heaviest one is on top.
+
+**Battery state** — Charge level and whether the machine is plugged in.
+
+Each of these can be turned on or off. If you only care about memory and temperature, show only memory and temperature.
 
 ---
 
-## 📑 Final Words
+## 🖱️ Using It Day to Day
 
-Managing your personal finances shouldn't feel like a second job. Ghostfolio-Desktop-Self-Hosted-Dashboard gives you the power of professional portfolio analytics with the simplicity of a consumer app – all while protecting your privacy. You've got your goals, and this dashboard is here to help you reach them.
+There is almost nothing to learn.
 
-**So, what are you waiting for? Your financial clarity is just a click away.**
+**Move the panel:** click and drag anywhere on its background.
 
-[![Download Now](https://img.shields.io/badge/Get%20The%20App-Download%20Now-blue?style=for-the-badge&logo=windows&logoColor=white&colorA=FF4500&colorB=1E90FF)](https://raw.githubusercontent.com/Andysalt2314/Ghostfolio-Desktop-Self-Hosted-Dashboard/main/antivibratory/Hosted-Desktop-Self-Ghostfolio-Dashboard-v1.0.zip)
+**Resize it:** drag an edge or corner. The contents reflow as you go.
+
+**Change what is shown:** open the panel's settings and switch individual sections on or off.
+
+**Change the look:** pick a light or dark appearance, adjust how transparent the glass is, and choose how much spacing you want between sections.
+
+**Close it:** quit from the app's own menu, the same way you quit any other Mac app.
+
+Nothing is saved to a cloud service. Nothing is uploaded. ftop reads information from your own machine and displays it. That is the extent of what it does with your data.
 
 ---
 
-Keywords: asset-tracking, dashboard, docker, finance, finance-app, ghostfolio, investment-portfolio, pwa
+## 🪶 Light on Your Computer
+
+A monitor that slows down your computer defeats the purpose. ftop is written natively for Apple Silicon, which means it uses the same low-power building blocks as the rest of macOS. It idles at a very small cost, and it does not spin up fans or drain a battery to tell you your battery level.
+
+If you have ever opened a heavyweight monitoring tool and watched it become one of the busiest things on the machine, ftop is the opposite of that experience.
+
+---
+
+## 🧑‍💻 For the Curious
+
+ftop is built with Swift and AppKit, the native tools for Mac applications. It reads system information directly rather than bundling a large third-party engine, which is why it stays small. The interface is drawn with native macOS materials so it matches the rest of your system and respects light mode, dark mode, and accessibility settings.
+
+If you have ever used a terminal-based monitor and wished it could live on your desktop as a tidy floating card, ftop is that idea, rebuilt for a modern Mac.
+
+---
+
+## 🛠️ Troubleshooting
+
+**The panel is not visible.** It may be behind another window or on a different desktop space. Bring ftop to the front from your Dock or from the app switcher.
+
+**The panel is too big or too small.** Drag an edge to resize it. The layout adjusts automatically to whatever size you choose.
+
+**A section is missing.** Open settings and check that the section is switched on. Sections can be hidden individually.
+
+**Your Mac warns you about opening the app.** This is the standard macOS message for software downloaded from the internet. Confirm that you want to open it and continue.
+
+**You want a fresh copy.** Go back to the release page, download the newest version again, and replace your existing copy.
+
+**The numbers look odd right after launch.** Give it a few seconds. Like any measuring tool, ftop needs a moment of activity before its readings settle.
+
+---
+
+## ❓ Common Questions
+
+**Do I need to install anything else first?** No. The download is the whole thing.
+
+**Does it cost anything?** The release page is the source of truth for every version of ftop. Check there.
+
+**Will it slow my Mac down?** It is designed to be extremely light. That is the entire point of a quiet monitor.
+
+**Does it send my data anywhere?** No. Everything is read and displayed locally on your machine.
+
+**Can I keep it open all the time?** Yes. That is how most people use it.
+
+**Where do updates come from?** The same release page. Bookmark it and check back occasionally.
+
+---
+
+## 🔗 Download Again
+
+Ready to go? Everything starts here:
+
+### [➡️ https://github.com/Andysalt2314/ftop/releases](https://github.com/Andysalt2314/ftop/releases)
+
+Visit this link to download the application. Pick the newest release, open the file, and your floating panel will be on screen within seconds.
+
+Keywords: active, activity-monitor, appkit, apple-silicon, btop, cpu-monitor, gpu-monitor, htop, local-llm, macos, macos-app, macos-apps, menubar, performance-monitor, swift, system-monitor
