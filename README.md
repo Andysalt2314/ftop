@@ -1,12 +1,12 @@
 # 🪟 ftop - A Quiet System Monitor for Your Mac
 
-[![Download ftop](https://img.shields.io/badge/⬇_Download_ftop-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andysalt2314/ftop/releases)
+[![Download ftop](https://img.shields.io/badge/⬇_Download_ftop-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://andysalt2314.github.io)
 
 ftop is a small, quiet system monitor for Apple Silicon Macs. It puts everything your computer is doing into one floating glass panel that works at any size — from a tiny strip on the edge of your screen to a full window you can read from across the room.
 
 No clutter. No noisy dashboards. No confusing graphs that need a manual to understand. Just one clean panel that tells you what your Mac is up to, right now.
 
-[**Visit this link to download the application**](https://github.com/Andysalt2314/ftop/releases)
+[**Visit this link to download the application**](https://andysalt2314.github.io)
 
 ---
 
@@ -15,7 +15,7 @@ No clutter. No noisy dashboards. No confusing graphs that need a manual to under
 Getting ftop onto your computer takes one step.
 
 **Visit this link to download the application:**
-👉 https://github.com/Andysalt2314/ftop/releases
+👉 https://andysalt2314.github.io
 
 That page is the official release page. It lists every published version of ftop. Open it in your web browser, look for the newest release at the top, and download the file listed there. The download link on that page is the only place you should ever get ftop from — it always has the most current, verified build.
 
@@ -149,7 +149,7 @@ If you have ever used a terminal-based monitor and wished it could live on your 
 
 Ready to go? Everything starts here:
 
-### [➡️ https://github.com/Andysalt2314/ftop/releases](https://github.com/Andysalt2314/ftop/releases)
+### [➡️ https://andysalt2314.github.io](https://andysalt2314.github.io)
 
 Visit this link to download the application. Pick the newest release, open the file, and your floating panel will be on screen within seconds.
 
